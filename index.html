@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SHINNY Box: regalos y cuidado personal personalizados." />
+    <title>SHINNY Box | Armá tu regalo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio de SHINNY Box">
+        <img src="assets/logo.jpg" alt="Logo de SHINNY Box" />
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#catalogo">Catálogo</a>
+        <a class="instagram-link" href="https://www.instagram.com/shinnybox?igsh=bDBndDBocmFiaWZ2&igsi=bDBndDBocmFiaWZ2" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <button class="cart-button" id="open-cart" type="button" aria-label="Ver mi Box">
+        Mi Box <span id="cart-count">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow">REGALOS Y CUIDADO PERSONAL</p>
+          <h1>Un regalo pensado<br />para <span class="script">sorprender</span>.</h1>
+          <p>Elegí tus favoritos de maquillaje, skincare y accesorios. Nosotras preparamos una SHINNY Box única para vos.</p>
+          <a class="button button-primary" href="#como-funciona">Armá tu Box</a>
+          <a class="hero-instagram" href="https://www.instagram.com/shinnybox?igsh=bDBndDBocmFiaWZ2&igsi=bDBndDBocmFiaWZ2" target="_blank" rel="noopener">Seguinos en Instagram: @shinnybox ↗</a>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-image" src="assets/labial-exfoliante-lipcare-pink21.jpeg" alt="Labial exfoliante Lip Care Pink 21 disponible en SHINNY Box" />
+          <div class="hero-product-note"><span>PRODUCTO DESTACADO</span><strong class="script">Lip Care exfoliante</strong><small>$2.300</small></div>
+        </div>
+      </section>
+
+      <section class="steps" id="como-funciona" aria-labelledby="steps-title">
+        <div class="section-intro">
+          <p class="eyebrow">SÚPER SIMPLE</p>
+          <h2 id="steps-title">Tu regalo, a tu manera</h2>
+        </div>
+        <ol>
+          <li><span>01</span><h3>Elegí tu presentación</h3><p>Podés elegir caja grande, mediana, chica o bolsita.</p></li>
+          <li><span>02</span><h3>Armá tu Box</h3><p>Sumá los productos que más te gusten del catálogo.</p></li>
+          <li><span>03</span><h3>Enviá tu pedido</h3><p>Copiá tu resumen y escribinos por Instagram para coordinar.</p></li>
+        </ol>
+      </section>
+
+      <section class="builder" id="catalogo" aria-labelledby="catalog-title">
+        <div class="section-intro builder-heading">
+          <div>
+            <p class="eyebrow">PASO 1 Y 2</p>
+            <h2 id="catalog-title">Armá tu Box</h2>
+            <p>Primero elegí una presentación y después agregá los productos que quieras.</p>
+          </div>
+          <button class="button button-outline" type="button" id="open-cart-secondary">Ver mi Box <span id="cart-count-secondary">0</span></button>
+        </div>
+
+        <div class="box-stage" aria-live="polite">
+          <div class="stage-copy">
+            <p class="stage-label">ELEGÍ TU PRESENTACIÓN</p>
+            <h3 id="selected-box-name">Tu próxima SHINNY Box</h3>
+            <p id="selected-box-description">Seleccioná una presentación para empezar a armar un regalo único.</p>
+            <strong id="selected-box-price">Desde $200</strong>
+          </div>
+          <div class="box-art" id="box-art" data-size="default" aria-hidden="true">
+            <div class="box-bow"><i></i><i></i><b></b></div>
+            <div class="box-lid"></div>
+            <div class="box-front"><span>SHINNY</span><em>Box</em></div>
+            <div class="box-shadow"></div>
+            <div class="bag-shape">
+              <div class="bag-handle"><i></i><i></i></div>
+              <div class="bag-fold"></div>
+              <div class="bag-body"><span>SHINNY</span><em>Box</em></div>
+              <div class="bag-shadow"></div>
+            </div>
+          </div>
+          <p class="stage-note">El precio de la presentación se suma automáticamente a tu pedido.</p>
+        </div>
+
+        <div class="box-options" id="box-options" aria-label="Elegí una presentación"></div>
+
+        <div class="catalog-controls">
+          <div class="filters" aria-label="Filtrar productos">
+            <button class="filter active" type="button" data-filter="todos">Todo</button>
+            <button class="filter" type="button" data-filter="maquillaje">Maquillaje</button>
+            <button class="filter" type="button" data-filter="skincare">Skincare</button>
+            <button class="filter" type="button" data-filter="accesorios">Accesorios</button>
+          </div>
+          <p id="catalog-status" aria-live="polite"></p>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="details" aria-labelledby="details-title">
+        <div>
+          <p class="eyebrow">DETALLES QUE IMPORTAN</p>
+          <h2 id="details-title">Una Box hecha para esa persona especial.</h2>
+        </div>
+        <div class="details-copy">
+          <p>También hacemos diseños especiales para cumpleaños, aniversarios y eventos. Para pedidos temáticos, pedinos con 10 días de anticipación.</p>
+          <p><strong>Retiros:</strong> Crovara, San Justo y Tapiales. Hacemos envíos con costo adicional.</p>
+          <a class="button button-primary" href="https://www.instagram.com/shinnybox?igsh=bDBndDBocmFiaWZ2&igsi=bDBndDBocmFiaWZ2" target="_blank" rel="noopener">Hablar por Instagram</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <img src="assets/logo.jpg" alt="SHINNY Box" />
+      <p>Regalos personalizados con <span class="script">mucho amor</span>.</p>
+      <a href="https://www.instagram.com/shinnybox?igsh=bDBndDBocmFiaWZ2&igsi=bDBndDBocmFiaWZ2" target="_blank" rel="noopener">@shinnybox</a>
+    </footer>
+
+    <aside class="cart-panel" id="cart-panel" aria-hidden="true" aria-labelledby="cart-title">
+      <div class="cart-head"><div><p class="eyebrow">TU PEDIDO</p><h2 id="cart-title">Tu SHINNY Box</h2></div><button class="icon-button" id="close-cart" type="button" aria-label="Cerrar">×</button></div>
+      <div class="cart-content" id="cart-content"></div>
+      <div class="cart-footer">
+        <div class="cart-total"><span>Total</span><strong id="cart-total">$0</strong></div>
+        <button class="button button-primary button-full" id="copy-order" type="button">Copiar resumen del pedido</button>
+        <a class="button button-outline button-full" href="https://www.instagram.com/shinnybox?igsh=bDBndDBocmFiaWZ2&igsi=bDBndDBocmFiaWZ2" target="_blank" rel="noopener">Enviar por Instagram</a>
+        <p class="order-note" id="copy-status" aria-live="polite">Al abrir Instagram, pegá el resumen en un mensaje a @shinnybox.</p>
+      </div>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
